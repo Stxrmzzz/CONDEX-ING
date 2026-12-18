@@ -151,8 +151,42 @@
 
 
     <!-- CONTACTO -->
-    <section id="contacto">
-        <h2>Contacto</h2>
+    <section id="contacto" class="contacto">
+        <h2>CONTÁCTANOS</h2>
+        <div class="contacto-container">
+            <div class="contacto-info">
+                <h3>Hablemos de tu proyecto</h3>
+                <p>Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
+                <!-- Escribe cada dato dentro de su <span></span> -->
+                <dl>
+                    <dt>Teléfono</dt>
+                    <dd><span></span></dd>
+                    <dt>Correo</dt>
+                    <dd><span></span></dd>
+                    <dt>Dirección</dt>
+                    <dd><span></span></dd>
+                    <dt>Horario</dt>
+                    <dd><span></span></dd>
+                </dl>
+            </div>
+
+            <!-- El formulario todavía no envía nada: falta conectarlo a un servicio de envío -->
+            <form class="contacto-form">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre">
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo">
+
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono">
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+
+                <button type="button">ENVIAR MENSAJE</button>
+            </form>
+        </div>
     </section>
 
     <!-- FOOTER -->

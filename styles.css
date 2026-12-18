@@ -537,3 +537,113 @@ nav {
         margin-right: auto;
     }
 }
+
+/* CONTACTO */
+
+.contacto {
+    background-color: #F1F2F2;
+    text-align: center;
+    padding: 20px 20px 80px;
+}
+
+.contacto h2 {
+    font-family: "Oswald", sans-serif;
+    border-bottom: 3px solid #ecbc0b;
+    padding: 25px 0 5px;
+    display: inline-block;
+}
+
+.contacto-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    max-width: 1000px;
+    margin: 25px auto 0;
+    text-align: left;
+    background-color: #ffffff;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contacto-info {
+    background-color: rgb(33, 34, 35);
+    color: #ffffff;
+    padding: 40px;
+}
+
+.contacto-info h3 {
+    font-family: "Oswald", sans-serif;
+    color: #ecbc0b;
+    font-size: 26px;
+    font-weight: 500;
+    margin-top: 0;
+}
+
+.contacto-info dt {
+    color: #ecbc0b;
+    font-weight: 700;
+    margin-top: 22px;
+}
+
+.contacto-info dd {
+    margin: 6px 0 0;
+    min-height: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    overflow-wrap: anywhere;
+}
+
+.contacto-form {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+.contacto-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    font: inherit;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+.contacto-form textarea {
+    resize: vertical;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+    outline: 2px solid #ecbc0b;
+    border-color: transparent;
+}
+
+.contacto-form button {
+    font: inherit;
+    font-weight: 700;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ecbc0b;
+    color: rgb(34, 33, 32);
+    cursor: pointer;
+}
+
+.contacto-form button:hover {
+    background-color: #d4a90a;
+}
+
+@media (max-width: 768px) {
+    .contacto-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-info,
+    .contacto-form {
+        padding: 25px;
+    }
+}
